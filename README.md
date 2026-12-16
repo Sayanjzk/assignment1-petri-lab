@@ -14,11 +14,11 @@ When checking the current version, all 10 tests pass:
 Passed: 10, failed: 0
 ```
 #3
-```markdown
+
 ![The beginning of the simulation: division and death](docs/screenshots/main-begin.png)
 ![Final statistics](docs/screenshots/main-end.png)
 ![All tests pass.](docs/screenshots/tests.png)
-```
+
 #4
 why is there no setter for species, energy and generation?
   I didn’t create setters for these fields because they should only change according to the program’s rules. species is the type of microbe; it is set at creation and does not change thereafter. energy changes when the microbe eats, lives, or divides. If you add a setter, you can set any energy and bypass these rules. generation indicates the generation: for a new microbe, it’s 1, and for a daughter microbe, it’s the parent’s generation plus one, so there’s no need to set it manually.
